@@ -1,0 +1,10 @@
+checkpoints
+checkpoints_autoencoder
+checkpoints_classifier
+checkpoints_dense
+checkpoints_resnet
+checkpoints_unet
+checkpoints_vit_TL
+
+EuroSAT
+EuroSAT_Augmented
